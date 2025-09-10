@@ -1,0 +1,171 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Booking Form Styles */
+.booking-form {
+  max-width: 500px;
+  margin: auto;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Heading */
+.booking-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* Labels */
+.booking-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #555;
+  margin-right: 8px;
+  vertical-align: middle;
+
+}
+
+/* Inputs */
+.booking-form input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Input focus effect */
+.booking-form input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Button */
+.booking-form button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Button hover effect */
+.booking-form button:hover {
+  background-color: #0056b3;
+  transform: scale(1.02);
+}
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+
+/* Confirmation message */
+.confirmation-message {
+  color: green;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: 600;
+  font-size: 1rem;
+  opacity: 0;
+  animation: fadeIn 0.8s forwards;
+}
+
+/* Toastify override (optional) */
+.Toastify__toast {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 0.95rem;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .booking-form {
+    padding: 1rem;
+    max-width: 90%;
+  }
+
+  .booking-form input,
+  .booking-form button {
+    font-size: 0.9rem;
+  }
+
+  .confirmation-message {
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .booking-form {
+    background-color: #1e1e1e;
+    color: #eee;
+    box-shadow: none;
+  }
+
+  .booking-form input {
+    background-color: #2c2c2c;
+    color: #fff;
+    border: 1px solid #555;
+  }
+
+  .booking-form button {
+    background-color: #0a84ff;
+  }
+
+  .booking-form button:hover {
+    background-color: #0060df;
+  }
+
+  .confirmation-message {
+    color: #4caf50;
+  }
+}
+
