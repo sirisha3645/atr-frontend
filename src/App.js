@@ -1,26 +1,12 @@
-import BookingForm from './BookingForm';
-import 'react-toastify/dist/ReactToastify.css';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import { ToastContainer } from 'react-toastify';
-import AvailablePage from './AvailablePage';
-import './App.css';
+import React from 'react';
+import DriverDashboard from './DriverDashboard';
 
 function App() {
   return (
-    <Router>
-      <div className="App">
-        <Routes>
-          <Route path="/" element={<BookingForm />} />
-          <Route path="/available" element={<AvailablePage />} />
-        </Routes>
-        <ToastContainer />
-      </div>
-    </Router>
+    <div>
+      <DriverDashboard />
+    </div>
   );
 }
 
-
 export default App;
-
-
--
